@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Тренировка</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Логотип</div>
+        <nav class="nav">
+            <a href="#" class="nav__link">Главная</a>
+            <a href="#" class="nav__link">О нас</a>
+            <a href="#" class="nav__link">Услуги</a>
+            <a href="#" class="nav__link">Контакты</a>
+        </nav>
+        <button class="hamburger" aria-label="Открыть меню">
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+            <span class="hamburger__line"></span>
+        </button>
+    </header>
+    <section>
+        <div class="container">
+  <div class="block left">
+    <h3>Левый блок</h3>
+    <p>Содержимое левого блока. Здесь может быть текст, картинки или другие элементы.</p>
+  </div>
+  <div class="block right">
+    <h3>Правый блок</h3>
+    <p>Содержимое правого блока. На мобильных будет выше левого.</p>
+  </div>
+</div>
+
+    </section>
+    <footer class="footer">
+    <div class="accordion">
+        <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+                О компании
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+                <p>Мы работаем с 2010 года. Наша миссия —...</p>
+                <ul>
+                    <li><a href="#">История</a></li>
+                    <li><a href="#">Команда</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+                Услуги
+                <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+                <ul>
+                    <li><a href="#">Веб‑разработка</a></li>
+                    <li><a href="#">Дизайн</a></li>
+                    <li><a href="#">SEO</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <button class="accordion-header" aria-expanded="false">
+                Контакты
+                <span class="accordion-icon">-</span>
+            </button>
+            <div class="accordion-body">
+                <address>
+                    Email: info@site.ru<br>
+                    Телефон: +7 (495) 123-45-67
+                </address>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
